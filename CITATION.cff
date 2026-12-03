@@ -1,10 +1,9 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "謀道引階(哈佛燕京圖書館 DRS 428685382,1889 年刊本)轉錄 / Mou dao yin jie: Transcription",
+  "title": "謀道引階（哈佛燕京圖書館 DRS 428685382，1889 年刊本）轉錄 / Mou dao yin jie: Transcription",
   "message": "If you use this dataset, cite this version and the source copy.",
-  "version": "0.2.0",
-  "date-released": "2026-11-24",
+  "version": "0.2.1",
   "authors": [
     {
       "family-names": "Chu",
@@ -13,9 +12,9 @@
       "website": "https://github.com/poplolioi11"
     }
   ],
-  "url": "https://github.com/poplolioi11/mou-dao-yin-jie/releases/tag/v0.2.0",
+  "url": "https://doi.org/10.5281/zenodo.24783283",
   "repository-code": "https://github.com/poplolioi11/mou-dao-yin-jie",
-  "abstract": "Mou dao yin jie is a one-volume late Qing Chinese Christian tract by Xiu Huayang (Francis Huberty James). The title leaf of this woodblock edition is dated 1889 (Guangxu 15) and bears the imprint of Tongwenzhai in Jinan Prefecture, Shandong. The dialogue opens by asking who gives people life and sustains them. It cites the Book of Odes and the Book of Documents and explains the relationship between Heaven in the Confucian classics and God (Shangdi). The questions then turn to how Heaven and human beings respond to one another, how conscience distinguishes good from evil, and how people can repent, do good, and pray. The closing Morning and Evening Prayer for Seekers of the Way thanks God in the first person for giving and sustaining life and for teaching, then asks for help in amending one’s conduct and preparing for the life to come. The dialogue and prayer offer material for studying how late Qing missionaries used the Confucian classics and their moral vocabulary to explain Christian belief and daily practice.\n\nThis dataset uses 26 fixed images from Harvard-Yenching Library DRS 428685382. The main text is transcribed from 15 pages. The AI-reviewed JSON, TXT and TEI transcription retains 31 unresolved comparison items. Full human collation is outstanding.",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 26 source frames and 194 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
   "keywords": [
     "宗教史",
     "History of Religion",
@@ -53,12 +52,21 @@
     "Christian doctrine",
     "傳教印刷"
   ],
-  "doi": "10.5281/zenodo.24487087",
-  "identifiers": [
+  "doi": "10.5281/zenodo.24783283",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24487086",
-      "description": "Zenodo series DOI for all versions"
+      "type": "data",
+      "title": "謀道引階(DRS 428685382) / Mou dao yin jie: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914",
+          "website": "https://github.com/poplolioi11"
+        }
+      ],
+      "doi": "10.5281/zenodo.24487087"
     }
   ]
 }
