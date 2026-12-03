@@ -1,4 +1,4 @@
-# 謀道引階（DRS 428685382） / Mou dao yin jie: Transcription Dataset
+# 謀道引階(哈佛燕京圖書館 DRS 428685382,1889 年刊本)轉錄 / Mou dao yin jie: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 428685382，索書號 RAREB TA 1980.2 2470.3。題葉著錄為光緒十五年己丑（1889），並印「濟南府同文齋藏板」。 [館目](https://id.lib.harvard.edu/alma/990094317070203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_428685382_%E8%AC%80%E9%81%93%E5%BC%95%E9%9A%8E.pdf&oldid=1293876337) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428685382)
 
@@ -34,3 +34,13 @@ The two independent readings used the same fixed source images. Claude produced 
 曲宸宇（Chu, Chen-Yu）。2026。謀道引階（DRS 428685382） / Mou dao yin jie: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/mou-dao-yin-jie/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24487087) · [系列 DOI](https://doi.org/10.5281/zenodo.24487086)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 26 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/mou-dao-yin-jie/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
