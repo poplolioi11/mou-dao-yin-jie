@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "謀道引階(哈佛燕京圖書館 DRS 428685382,1889 年刊本)轉錄 / Mou dao yin jie: Transcription"
+version: "0.2.2"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.24487086"

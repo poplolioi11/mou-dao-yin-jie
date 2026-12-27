@@ -1,0 +1,17 @@
+{
+  "title": "謀道引階",
+  "series": "10.5281/zenodo.24487086",
+  "version": "0.2.2",
+  "source_doi": "10.5281/zenodo.24783283",
+  "source_zip_sha256": "ca0ec7fede7dce7d3c0c03ee33f55cf582b47db6ab1134be119ef7592c3485fa",
+  "source_document_sha256": "628bf5571a77f06c6c174a3ea3f0f62f9d92e9fc33e73dcf40e554b689c10b8d",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 1,
+  "pending": 0,
+  "units": 194,
+  "pages": 26,
+  "characters": 3089
+}
